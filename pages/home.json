@@ -1,0 +1,142 @@
+{
+  "name": "home",
+  "type": "page",
+  "url": "/home",
+  "params": {},
+  "variables": [
+    {
+      "name": "array",
+      "description": "",
+      "type": "property",
+      "value": "['Pearson','Specter','Litt']"
+    },
+    {
+      "name": "prop",
+      "description": "Drop this on Conditional Classes > condition1",
+      "type": "property",
+      "value": ""
+    },
+    {
+      "name": "arr",
+      "description": "",
+      "type": "array",
+      "children": [
+        {
+          "name": "0",
+          "description": "",
+          "type": "object",
+          "properties": [
+            {
+              "name": "fn",
+              "description": "",
+              "type": "method",
+              "body": "",
+              "invokeOnLoad": false,
+              "isAsync": false,
+              "returnType": {
+                "name": "any"
+              },
+              "parameters": [],
+              "watch": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "children": [
+    {
+      "name": "div",
+      "nodeName": "div",
+      "elementId": "",
+      "attributes": [
+        {
+          "property": "data-id",
+          "value": "1WZqkC"
+        }
+      ],
+      "classList": [],
+      "conditionalClasses": [],
+      "conditionalStyles": [],
+      "contentType": "text",
+      "displayExpression": "",
+      "events": {},
+      "iterate": {
+        "array": "",
+        "variable": "",
+        "trackByIndex": false
+      },
+      "styles": [
+        {
+          "property": "display",
+          "value": "flex",
+          "enabled": true
+        },
+        {
+          "property": "justify-content",
+          "value": "center",
+          "enabled": true
+        },
+        {
+          "property": "align-items",
+          "value": "center",
+          "enabled": true
+        },
+        {
+          "property": "height",
+          "value": "100%",
+          "enabled": true
+        },
+        {
+          "property": "font-size",
+          "value": "1rem",
+          "enabled": true
+        },
+        {
+          "property": "flex-direction",
+          "value": "column",
+          "enabled": true
+        }
+      ],
+      "children": [
+        {
+          "name": "p",
+          "nodeName": "p",
+          "elementId": "",
+          "attributes": [
+            {
+              "property": "data-id",
+              "value": "Ph0RZR"
+            }
+          ],
+          "classList": [],
+          "conditionalClasses": [
+            {
+              "className": "test",
+              "condition": "x"
+            }
+          ],
+          "conditionalStyles": [],
+          "contentType": "text",
+          "displayExpression": "true",
+          "events": {},
+          "iterate": {
+            "array": "$ctrl.array",
+            "variable": "array"
+          },
+          "styles": [],
+          "children": [
+            {
+              "name": "text",
+              "nodeName": "text",
+              "textContent": "array",
+              "evaluate": true
+            }
+          ],
+          "comments": ""
+        }
+      ],
+      "comments": ""
+    }
+  ]
+}
